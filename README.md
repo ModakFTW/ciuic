@@ -105,6 +105,6 @@ python data/scripts/copy_mocks.py
 
 ## Team
 
-- **Harsh** — `web/` (React frontend), PPT, pitch
-- **JJ** — `engine/ml/`, `engine/optimize.py`, `/analyze`, `/allocate`, `/scenario`
+- **Harsh** — `web/` (React frontend),integration, PPT.
+- **JJ** — `engine/ml/`, `engine/optimize.py`, `/analyze`, `/allocate`, `/scenario`, model evaluation, tests, external API, Project Pitch.
 - **Hardik** — `data/`, `engine/metrics.py`, `simulate.py`, `cppi.py`, `compare.py`, `/track`, `/simulate`, `/benchmark`, `/compare`, `/shield`, tests, security, integration
